@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Comp1551Coursework.BusinessLogic/Comp1551Coursework.BusinessLogic.csproj" />
+  <Project Path="Comp1551Coursework.Common/Comp1551Coursework.Common.csproj" Id="26de4c60-892a-4d20-833c-4fcf177034f6" />
+  <Project Path="Comp1551Coursework.Data/Comp1551Coursework.Data.csproj" />
+  <Project Path="Comp1551Coursework.WindowsForm/Comp1551Coursework.WindowsForm.csproj" Id="281a16f3-4a93-40d8-a4b8-b7038f5f3f1c" />
+</Solution>
